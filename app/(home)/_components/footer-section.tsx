@@ -285,13 +285,24 @@ export default function FooterSection() {
           </FooterColumn>
         </div>
 
-        <div className="relative flex min-h-[44px] items-center justify-center overflow-hidden rounded-lg border border-[#d99aff]/50 bg-white px-2 py-2 sm:min-h-[64px] sm:rounded-xl sm:px-4 sm:py-4 md:min-h-[83px] md:rounded-[18px] md:px-6 md:py-6 dark:border-white/20 dark:bg-[rgba(255,255,255,0.06)]">
+        <div className="relative grid w-full min-h-[44px] grid-cols-2 items-center gap-x-2 gap-y-1 overflow-hidden rounded-lg border border-[#d99aff]/50 bg-white px-2 py-2 sm:min-h-[64px] sm:gap-x-4 sm:rounded-xl sm:px-4 sm:py-4 md:min-h-[83px] md:rounded-[18px] md:px-6 md:py-6 dark:border-white/20 dark:bg-[rgba(255,255,255,0.06)]">
           <div
             aria-hidden
             className="pointer-events-none absolute inset-0 opacity-40 bg-[url('/images/footer/footer-copyright-pattern-decoration.webp')] bg-cover bg-center dark:hidden"
           />
-          <p className="relative text-center text-[10px] font-medium leading-tight text-[#313131] sm:text-xs sm:leading-snug md:text-sm lg:text-lg dark:text-[#eac8ff]">
+          <p className="relative min-w-0 justify-self-start text-left text-[10px] font-medium leading-snug text-[#313131] sm:text-xs md:text-sm lg:text-lg dark:text-[#eac8ff]">
             Copyright 2024-2026 TrendEvo | All Right Reserved
+          </p>
+          <p className="relative min-w-0 justify-self-end text-right text-[10px] font-medium leading-snug text-[#313131] sm:text-xs md:text-sm lg:text-lg dark:text-[#eac8ff]">
+            Developed and designed by{' '}
+            <a
+              href="https://inforisen.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#8f2acd] underline decoration-[#8f2acd]/35 underline-offset-2 transition-colors hover:text-[#ae4de8] hover:decoration-[#ae4de8] dark:text-[#ae4de8] dark:decoration-[#ae4de8]/40 dark:hover:text-[#cc7aff]"
+            >
+              Inforisen
+            </a>
           </p>
         </div>
       </footer>

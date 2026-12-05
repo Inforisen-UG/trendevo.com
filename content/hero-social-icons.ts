@@ -1,9 +1,11 @@
 import type { HeroSocialIcon } from '@/components/sections/hero-section';
+import { trendevoFacebookUrl } from '@/lib/social-urls';
 
 export const heroSocialIcons: HeroSocialIcon[] = [
   {
     label: 'Facebook',
     src: '/images/contact-us/contact-us-facebook-icon.webp',
+    href: trendevoFacebookUrl,
   },
   {
     label: 'Instagram',

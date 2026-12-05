@@ -4,6 +4,7 @@ import PrimarySection from '@/components/sections/primary-section';
 import { data as homePageData } from '@/app/(home)/page-data';
 import { cn } from '@/lib/utils';
 import { renderText } from '@/lib/utils/renderText';
+import { trendevoFacebookUrl } from '@/lib/social-urls';
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -39,7 +40,7 @@ const companyLinks = [
 const socialLinks = [
   {
     label: 'Facebook',
-    href: '#',
+    href: trendevoFacebookUrl,
     iconSrc: '/images/icons/footer-facebook-icon.webp',
   },
   {
@@ -112,12 +113,10 @@ function SocialLink({
   label: string;
   iconSrc: string;
 }) {
-  return (
-    <Link
-      href={href}
-      aria-label={label}
-      className="relative flex size-9 shrink-0 items-center justify-center sm:size-10"
-    >
+  const className =
+    'relative flex size-9 shrink-0 items-center justify-center sm:size-10';
+  const children = (
+    <>
       <Image
         src="/images/icons/footer-social-hex-bg-decoration.svg"
         alt="Decorative footer social link hexagon background"
@@ -140,6 +139,26 @@ function SocialLink({
         className="relative z-10 size-5 object-contain sm:size-6"
         aria-hidden
       />
+    </>
+  );
+
+  if (/^https?:\/\//i.test(href)) {
+    return (
+      <a
+        href={href}
+        aria-label={label}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={className}
+      >
+        {children}
+      </a>
+    );
+  }
+
+  return (
+    <Link href={href} aria-label={label} className={className}>
+      {children}
     </Link>
   );
 }

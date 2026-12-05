@@ -9,6 +9,7 @@ import { cn } from '@/lib/utils';
 export type HeroSocialIcon = {
   label: string;
   src: string;
+  href?: string;
 };
 
 export type HeroTrustBadge = {
@@ -157,17 +158,44 @@ function HeroTrustBadgeBar({ badge }: { badge: HeroTrustBadge }) {
   );
 }
 
+function HeroSocialIconShell({
+  icon,
+  className,
+  children,
+}: {
+  icon: HeroSocialIcon;
+  className?: string;
+  children: ReactNode;
+}) {
+  if (icon.href) {
+    return (
+      <a
+        href={icon.href}
+        aria-label={icon.label}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={className}
+      >
+        {children}
+      </a>
+    );
+  }
+
+  return <div className={className}>{children}</div>;
+}
+
 function HeroSocialOverlay({ icons }: { icons: HeroSocialIcon[] }) {
   return (
     <div className="absolute inset-x-0 bottom-0 rounded-[20px] bg-white/5 px-4 py-5 backdrop-blur-sm">
       <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
         {icons.map((icon) => (
-          <div
+          <HeroSocialIconShell
             key={icon.label}
+            icon={icon}
             className="relative size-16 overflow-hidden rounded-xl sm:size-20"
           >
             <Image src={icon.src} alt={icon.label} fill className="object-cover" />
-          </div>
+          </HeroSocialIconShell>
         ))}
       </div>
     </div>
@@ -194,7 +222,10 @@ function HeroGlassSocialBar({
             className="contact-hero-icon-wave flex shrink-0 justify-center self-center"
             style={{ animationDelay: `${index * 0.2}s` }}
           >
-            <div className="relative aspect-square w-full max-w-9 shrink-0 overflow-hidden rounded-lg sm:max-w-14 sm:rounded-xl md:max-w-16 lg:max-w-20">
+            <HeroSocialIconShell
+              icon={icon}
+              className="relative aspect-square w-full max-w-9 shrink-0 overflow-hidden rounded-lg sm:max-w-14 sm:rounded-xl md:max-w-16 lg:max-w-20"
+            >
               <Image
                 src={icon.src}
                 alt={icon.label}
@@ -202,7 +233,7 @@ function HeroGlassSocialBar({
                 className="object-contain"
                 sizes="(max-width: 640px) 36px, (max-width: 1024px) 56px, 80px"
               />
-            </div>
+            </HeroSocialIconShell>
           </div>
         ))}
       </div>

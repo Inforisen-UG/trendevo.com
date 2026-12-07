@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import FaqSection from '@/components/sections/faq-section';
 import { data as spotifyFollowersPageData } from '@/app/(subservice)/buy-spotify-followers/page-data';
@@ -10,13 +11,11 @@ import SpotifyFollowersWhoShouldBuySection from './_components/who-should-buy-se
 import SpotifyFollowersWhyChooseSection from './_components/why-choose-section';
 import SpotifyFollowersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
-  title: spotifyFollowersPageData.seo.title,
-  description: spotifyFollowersPageData.seo.description,
-  alternates: {
-    canonical: spotifyFollowersPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: spotifyFollowersPageData.seo.title,
+  description: spotifyFollowersPageData.seo.description,
+  canonical: spotifyFollowersPageData.seo.canonical,
+});
 
 export default function SpotifyFollowersPage() {
   return (

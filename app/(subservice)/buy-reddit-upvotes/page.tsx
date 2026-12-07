@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import RedditUpvotesHeroSection from '@/app/(subservice)/buy-reddit-upvotes/_com
 import RedditUpvotesOrderFormSection from '@/app/(subservice)/buy-reddit-upvotes/_components/order-form-section';
 import RedditUpvotesWorkingProcessSection from '@/app/(subservice)/buy-reddit-upvotes/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: redditUpvotesPageData.seo.title,
   description: redditUpvotesPageData.seo.description,
-};
+});
 
 export default function RedditUpvotesPage() {
   return (

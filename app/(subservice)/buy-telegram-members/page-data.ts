@@ -72,7 +72,7 @@ type TelegramMembersPageData = {
 
 export const data: TelegramMembersPageData = {
   seo: {
-    title: 'Buy Telegram Members in Bangladesh | TrendEvo',
+    title: 'Buy Telegram Members in Bangladesh',
     description:
       'Buy Telegram Members in Bangladesh from TrendEvo. Grow Telegram groups, channels, communities, and brands with bKash, Nagad, Rocket, fast delivery, and secure order tracking.',
     canonical: '/buy-telegram-members',

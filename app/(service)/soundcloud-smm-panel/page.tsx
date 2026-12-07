@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as soundcloudSmmPanelPageData } from '@/app/(service)/soundcloud-smm-panel/page-data';
@@ -9,13 +10,11 @@ import SoundcloudSmmPanelLeadingSection from './_components/leading-section';
 import SoundcloudSmmPanelSocialServiceSection from './_components/social-service-section';
 import SoundcloudSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: soundcloudSmmPanelPageData.seo.title,
   description: soundcloudSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: soundcloudSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: soundcloudSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

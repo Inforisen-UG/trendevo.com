@@ -69,7 +69,7 @@ type FacebookPageLikesPageData = {
 
 export const data: FacebookPageLikesPageData = {
   seo: {
-    title: 'Buy Facebook Page Likes in Bangladesh | TrendEvo',
+    title: 'Buy Facebook Page Likes in Bangladesh',
     description:
       'Buy Facebook Page Likes in Bangladesh with TrendEvo. Build trust for your business page using bKash, Nagad, Rocket, fast delivery, and secure orders.',
     canonical: '/buy-facebook-page-likes',

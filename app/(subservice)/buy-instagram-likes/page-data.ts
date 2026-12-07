@@ -72,7 +72,7 @@ type InstagramLikesPageData = {
 
 export const data: InstagramLikesPageData = {
   seo: {
-    title: 'Buy Instagram Likes in Bangladesh | TrendEvo',
+    title: 'Buy Instagram Likes in Bangladesh',
     description:
       'Buy Instagram Likes in Bangladesh with TrendEvo. Boost post engagement, Reels activity, and content trust using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-instagram-likes',

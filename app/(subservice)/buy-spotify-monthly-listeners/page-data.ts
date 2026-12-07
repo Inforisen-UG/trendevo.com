@@ -72,7 +72,7 @@ type SpotifyMonthlyListenersPageData = {
 
 export const data: SpotifyMonthlyListenersPageData = {
   seo: {
-    title: 'Buy Spotify Monthly Listeners in Bangladesh | TrendEvo',
+    title: 'Buy Spotify Monthly Listeners in Bangladesh',
     description:
       'Buy Spotify monthly listeners in Bangladesh from TrendEvo. Improve artist profile reach, audience signals, and music visibility with bKash, Nagad, and Rocket.',
     canonical: '/buy-spotify-monthly-listeners',

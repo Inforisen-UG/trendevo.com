@@ -11,6 +11,7 @@ import JsonLdScript from '@/components/seo/json-ld-script';
 import { signUpUrl } from '@/lib/auth-urls';
 import { buildBlogShareLinks, getBlogBySlug, getBlogs, parseBlogMetaKeywords } from '@/lib/blogs';
 import { buildBlogPostingSchema } from '@/lib/seo/json-ld';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { absoluteUrl } from '@/lib/site-url';
 
 type BlogDetailsPageProps = {
@@ -24,46 +25,46 @@ export async function generateMetadata({
   const blog = await getBlogBySlug(slug);
 
   if (!blog) {
-    return {
-      title: 'Blog | TrendEvo',
+    return createPageMetadata({
+      title: 'Blog',
       description:
         'Read the latest insights on social media marketing and SMM panel strategies from TrendEvo.',
-    };
+    });
   }
 
   const { seo, title, summary } = blog;
   const keywords = parseBlogMetaKeywords(seo.metaKeywords);
   const canonical = seo.canonicalUrl || absoluteUrl(`/blog/${slug}`);
+  const metaDescription =
+    seo.metaDescription ||
+    summary ||
+    'Read the latest insights on social media marketing and SMM panel strategies from TrendEvo.';
+  const ogTitle = seo.ogTitle || seo.metaTitle || title;
+  const ogDescription = seo.ogDescription || metaDescription;
+
+  const baseMetadata = createPageMetadata({
+    title: seo.metaTitle || title,
+    description: metaDescription,
+    canonical,
+    ogImage: seo.ogImage || undefined,
+    ogImageAlt: seo.ogImageAlt ?? ogTitle,
+    ogType: seo.ogType === 'article' ? 'article' : 'website',
+  });
 
   return {
-    title: seo.metaTitle || `${title} | TrendEvo Blog`,
-    description:
-      seo.metaDescription ||
-      summary ||
-      'Read the latest insights on social media marketing and SMM panel strategies from TrendEvo.',
+    ...baseMetadata,
     keywords: keywords.length > 0 ? keywords : undefined,
-    alternates: { canonical },
     openGraph: {
-      title: seo.ogTitle || title,
-      description: seo.ogDescription || summary,
-      url: canonical,
-      type: seo.ogType === 'article' ? 'article' : 'website',
-      locale: seo.ogLocale || undefined,
-      siteName: seo.ogSiteName || undefined,
-      images: seo.ogImage
-        ? [
-            {
-              url: seo.ogImage,
-              alt: seo.ogImageAlt ?? seo.ogTitle ?? title,
-            },
-          ]
-        : undefined,
+      ...baseMetadata.openGraph,
+      title: ogTitle,
+      description: ogDescription,
+      locale: seo.ogLocale || baseMetadata.openGraph?.locale,
+      siteName: seo.ogSiteName || baseMetadata.openGraph?.siteName,
     },
     twitter: {
-      card: 'summary_large_image',
-      title: seo.ogTitle || title,
-      description: seo.ogDescription || summary,
-      images: seo.ogImage ? [seo.ogImage] : undefined,
+      ...baseMetadata.twitter,
+      title: ogTitle,
+      description: ogDescription,
     },
   };
 }

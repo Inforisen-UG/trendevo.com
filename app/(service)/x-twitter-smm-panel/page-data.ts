@@ -135,7 +135,7 @@ const xTwitterFaqItems = [
 
 export const data: XTwitterSmmPanelPageData = {
   seo: {
-    title: 'Best X (Twitter) SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best X (Twitter) SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s X (Twitter) SMM Panel in Bangladesh. Buy followers, likes, reposts, comments, views, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/x-twitter-smm-panel',

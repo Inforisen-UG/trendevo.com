@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as youtubeSmmPanelPageData } from '@/app/(service)/youtube-smm-panel/page-data';
@@ -9,13 +10,11 @@ import YoutubeSmmPanelLeadingSection from './_components/leading-section';
 import YoutubeSmmPanelSocialServiceSection from './_components/social-service-section';
 import YoutubeSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: youtubeSmmPanelPageData.seo.title,
   description: youtubeSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: youtubeSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: youtubeSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

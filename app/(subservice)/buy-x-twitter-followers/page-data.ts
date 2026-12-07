@@ -74,7 +74,7 @@ type TwitterFollowersPageData = {
 
 export const data: TwitterFollowersPageData = {
   seo: {
-    title: 'Buy X (Twitter) Followers in Bangladesh | TrendEvo',
+    title: 'Buy X (Twitter) Followers in Bangladesh',
     description:
       'Buy X (Twitter) Followers in Bangladesh with TrendEvo. Build profile trust, authority, and audience growth using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-x-twitter-followers',

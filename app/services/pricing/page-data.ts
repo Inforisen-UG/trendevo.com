@@ -61,7 +61,7 @@ const premiumRows: ServicePricingRow[] = Array.from({ length: 5 }, (_, index) =>
 
 export const data: ServicesPricingPageData = {
   seo: {
-    title: 'Services & Pricing | TrendEvo',
+    title: 'Services & Pricing',
     description:
       'Discover TrendEvo full social media services and pricing guide across Facebook, Instagram, YouTube, TikTok, and more.',
     canonical: '/services/pricing',

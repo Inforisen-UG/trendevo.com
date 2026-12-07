@@ -72,7 +72,7 @@ type YoutubeLikesPageData = {
 
 export const data: YoutubeLikesPageData = {
   seo: {
-    title: 'Buy YouTube Likes in Bangladesh | TrendEvo',
+    title: 'Buy YouTube Likes in Bangladesh',
     description:
       'Buy YouTube Likes in Bangladesh with TrendEvo. Improve video engagement, viewer trust, and content credibility using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-youtube-likes',

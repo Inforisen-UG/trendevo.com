@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
 import { createSubserviceTestimonials } from '@/lib/subservice-testimonials';
@@ -12,13 +13,11 @@ import SoundcloudPlaysWhoShouldBuySection from './_components/who-should-buy-sec
 import SoundcloudPlaysWhyChooseSection from './_components/why-choose-section';
 import SoundcloudPlaysWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: soundcloudPlaysPageData.seo.title,
   description: soundcloudPlaysPageData.seo.description,
-  alternates: {
-    canonical: soundcloudPlaysPageData.seo.canonical,
-  },
-};
+  canonical: soundcloudPlaysPageData.seo.canonical,
+});
 
 export default function SoundcloudPlaysPage() {
   return (

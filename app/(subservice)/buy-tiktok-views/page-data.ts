@@ -146,7 +146,7 @@ export const data: TiktokViewsPageData = {
 
   seo: {
 
-    title: 'Buy TikTok Views in Bangladesh | TrendEvo',
+    title: 'Buy TikTok Views in Bangladesh',
 
     description:
 

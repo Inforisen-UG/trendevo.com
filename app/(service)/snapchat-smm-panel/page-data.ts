@@ -135,7 +135,7 @@ const snapchatFaqItems = [
 
 export const data: SnapchatSmmPanelPageData = {
   seo: {
-    title: 'Best Snapchat SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best Snapchat SMM Panel in Bangladesh',
     description:
       'Grow your Snapchat presence with TrendEvo’s Snapchat SMM Panel in Bangladesh. Get Snapchat subscribers, story views, Spotlight views, shares, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/snapchat-smm-panel',

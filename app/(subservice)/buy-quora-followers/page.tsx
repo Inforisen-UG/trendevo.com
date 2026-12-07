@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import QuoraFollowersHeroSection from '@/app/(subservice)/buy-quora-followers/_c
 import QuoraFollowersOrderFormSection from '@/app/(subservice)/buy-quora-followers/_components/order-form-section';
 import QuoraFollowersWorkingProcessSection from '@/app/(subservice)/buy-quora-followers/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: quoraFollowersPageData.seo.title,
   description: quoraFollowersPageData.seo.description,
-};
+});
 
 export default function QuoraFollowersPage() {
   return (

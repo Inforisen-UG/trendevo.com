@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as tiktokFollowersPageData } from '@/app/(subservice)/buy-tiktok-followers/page-data';
 import TiktokFollowersCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import TiktokFollowersWhoShouldBuySection from './_components/who-should-buy-sec
 import TiktokFollowersWhyChooseSection from './_components/why-choose-section';
 import TiktokFollowersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: tiktokFollowersPageData.seo.title,
   description: tiktokFollowersPageData.seo.description,
-  alternates: {
-    canonical: tiktokFollowersPageData.seo.canonical,
-  },
-};
+  canonical: tiktokFollowersPageData.seo.canonical,
+});
 
 export default function TiktokFollowersPage() {
   return (

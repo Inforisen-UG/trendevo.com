@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: TwitchViewersPageData = {
   seo: {
-    title: 'Buy Twitch Viewers | TrendEvo',
+    title: 'Buy Twitch Viewers',
     description:
       'Buy real Twitch viewers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-twitch-viewers',

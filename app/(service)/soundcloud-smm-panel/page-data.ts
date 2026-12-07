@@ -135,7 +135,7 @@ const soundcloudFaqItems = [
 
 export const data: SoundcloudSmmPanelPageData = {
   seo: {
-    title: 'Best SoundCloud SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best SoundCloud SMM Panel in Bangladesh',
     description:
       'Promote tracks faster with TrendEvo’s SoundCloud SMM Panel in Bangladesh. Get SoundCloud plays, followers, likes, reposts, comments, and music engagement with bKash, Nagad, and Rocket.',
     canonical: '/soundcloud-smm-panel',

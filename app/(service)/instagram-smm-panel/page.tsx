@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as instagramSmmPanelPageData } from '@/app/(service)/instagram-smm-panel/page-data';
@@ -9,13 +10,11 @@ import InstagramSmmPanelLeadingSection from './_components/leading-section';
 import InstagramSmmPanelSocialServiceSection from './_components/social-service-section';
 import InstagramSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: instagramSmmPanelPageData.seo.title,
   description: instagramSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: instagramSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: instagramSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

@@ -1,10 +1,11 @@
-import { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 
-export const metadata: Metadata = {
-  title: 'Buy Twitter Followers - Grow Your Audience | TrendEvo',
+export const metadata: Metadata = createPageMetadata({
+  title: 'Buy Twitter Followers - Grow Your Audience',
   description: 'Build your authority on X (Twitter) with real, high-quality followers. Fast delivery and 24/7 support to help you scale your profile.',
-};
+});
 
 const pricingPackages = [
   { amount: 100, price: '$4.99', popular: false },

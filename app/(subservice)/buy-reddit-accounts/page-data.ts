@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: RedditAccountPageData = {
   seo: {
-    title: 'Buy Reddit Account | TrendEvo',
+    title: 'Buy Reddit Account',
     description:
       'Buy real Reddit accounts at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-reddit-accounts',

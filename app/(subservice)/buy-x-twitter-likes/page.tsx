@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as twitterLikesPageData } from '@/app/(subservice)/buy-x-twitter-likes/page-data';
 import TwitterLikesCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import TwitterLikesWhoShouldBuySection from './_components/who-should-buy-sectio
 import TwitterLikesWhyChooseSection from './_components/why-choose-section';
 import TwitterLikesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: twitterLikesPageData.seo.title,
   description: twitterLikesPageData.seo.description,
-  alternates: {
-    canonical: twitterLikesPageData.seo.canonical,
-  },
-};
+  canonical: twitterLikesPageData.seo.canonical,
+});
 
 export default function TwitterLikesPage() {
   return (

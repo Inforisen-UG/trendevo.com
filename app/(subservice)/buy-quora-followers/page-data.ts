@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: QuoraFollowersPageData = {
   seo: {
-    title: 'Buy Quora Followers | TrendEvo',
+    title: 'Buy Quora Followers',
     description:
       'Buy real Quora followers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-quora-followers',

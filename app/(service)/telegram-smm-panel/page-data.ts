@@ -135,7 +135,7 @@ const telegramFaqItems = [
 
 export const data: TelegramSmmPanelPageData = {
   seo: {
-    title: 'Best Telegram SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best Telegram SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s Telegram SMM Panel in Bangladesh. Buy members, subscribers, post views, reactions, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/telegram-smm-panel',

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as spotifySmmPanelPageData } from '@/app/(service)/spotify-smm-panel/page-data';
@@ -9,13 +10,11 @@ import SpotifySmmPanelLeadingSection from './_components/leading-section';
 import SpotifySmmPanelSocialServiceSection from './_components/social-service-section';
 import SpotifySmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: spotifySmmPanelPageData.seo.title,
   description: spotifySmmPanelPageData.seo.description,
-  alternates: {
-    canonical: spotifySmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: spotifySmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

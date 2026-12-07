@@ -72,7 +72,7 @@ type InstagramSharesPageData = {
 
 export const data: InstagramSharesPageData = {
   seo: {
-    title: 'Buy Instagram Shares in Bangladesh | TrendEvo',
+    title: 'Buy Instagram Shares in Bangladesh',
     description:
       'Buy Instagram Shares in Bangladesh with TrendEvo. Improve Reels reach, content visibility, and share signals using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-instagram-shares',

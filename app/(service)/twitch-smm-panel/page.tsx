@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import StatsMarqueeSection from '@/app/about-us/_components/stats-marquee-section';
 import ServiceAdvantage from '@/components/sections/service-advantage';
@@ -10,10 +11,10 @@ import { data as twitchSmmPanelPageData } from '@/app/(service)/twitch-smm-panel
 import TwitchSmmPanelCtaSection from './_components/cta-section';
 import TwitchSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: twitchSmmPanelPageData.seo.title,
   description: twitchSmmPanelPageData.seo.description,
-};
+});
 
 const schema = {
   '@context': 'https://schema.org',

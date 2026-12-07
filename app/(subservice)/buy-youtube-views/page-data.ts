@@ -72,7 +72,7 @@ type YoutubeViewsPageData = {
 
 export const data: YoutubeViewsPageData = {
   seo: {
-    title: 'Buy YouTube Views in Bangladesh | TrendEvo',
+    title: 'Buy YouTube Views in Bangladesh',
     description:
       'Buy YouTube Views in Bangladesh with TrendEvo. Increase video visibility, content reach, and watch activity using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-youtube-views',

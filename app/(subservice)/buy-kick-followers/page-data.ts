@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: KickFollowersPageData = {
   seo: {
-    title: 'Buy Kick Followers | TrendEvo',
+    title: 'Buy Kick Followers',
     description:
       'Buy real Kick followers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-kick-followers',

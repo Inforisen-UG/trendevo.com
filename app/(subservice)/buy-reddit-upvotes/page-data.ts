@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: RedditUpvotesPageData = {
   seo: {
-    title: 'Buy Reddit Upvotes | TrendEvo',
+    title: 'Buy Reddit Upvotes',
     description:
       'Buy real Reddit upvotes at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-reddit-upvotes',

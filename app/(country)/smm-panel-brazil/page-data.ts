@@ -76,7 +76,7 @@ const smmPanelbrazilFaqItems = [
 
 export const data: SmmPanelbrazilPageData = {
   seo: {
-    title: 'SMM Panel Brazil | TrendEvo',
+    title: 'SMM Panel Brazil',
     description:
       'TrendEvo is a trusted SMM panel for Brazilian businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-brazil',

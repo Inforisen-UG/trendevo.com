@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import AdvantagesSection from '@/app/(home)/_components/advantages-section';
 import StatsMarqueeSection from '@/app/about-us/_components/stats-marquee-section';
 import CountryHero from '@/components/sections/country-hero';
@@ -10,10 +11,10 @@ import FaqSection from '@/components/sections/faq-section';
 import { data as smmPanelEgyptPageData } from '@/app/(country)/smm-panel-egypt/page-data';
 import SmmPanelEgyptCtaSection from './_components/cta-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: smmPanelEgyptPageData.seo.title,
   description: smmPanelEgyptPageData.seo.description,
-};
+});
 
 export default function SmmPanelEgyptPage() {
   return (

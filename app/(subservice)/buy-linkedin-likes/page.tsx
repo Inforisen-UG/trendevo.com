@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import FaqSection from '@/components/sections/faq-section';
 import { data as linkedinLikesPageData } from '@/app/(subservice)/buy-linkedin-likes/page-data';
@@ -10,13 +11,11 @@ import LinkedinLikesWhoShouldBuySection from './_components/who-should-buy-secti
 import LinkedinLikesWhyChooseSection from './_components/why-choose-section';
 import LinkedinLikesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
-  title: linkedinLikesPageData.seo.title,
-  description: linkedinLikesPageData.seo.description,
-  alternates: {
-    canonical: linkedinLikesPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: linkedinLikesPageData.seo.title,
+  description: linkedinLikesPageData.seo.description,
+  canonical: linkedinLikesPageData.seo.canonical,
+});
 
 export default function LinkedinLikesPage() {
   return (

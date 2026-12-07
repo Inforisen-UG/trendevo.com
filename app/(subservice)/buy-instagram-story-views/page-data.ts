@@ -72,7 +72,7 @@ type InstagramStoryViewsPageData = {
 
 export const data: InstagramStoryViewsPageData = {
   seo: {
-    title: 'Buy Instagram Story Views in Bangladesh | TrendEvo',
+    title: 'Buy Instagram Story Views in Bangladesh',
     description:
       'Buy Instagram Story Views in Bangladesh with TrendEvo. Improve story reach, daily visibility, and audience activity using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-instagram-story-views',

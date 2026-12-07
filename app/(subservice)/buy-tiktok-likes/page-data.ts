@@ -72,7 +72,7 @@ type TiktokLikesPageData = {
 
 export const data: TiktokLikesPageData = {
   seo: {
-    title: 'Buy TikTok Likes in Bangladesh | TrendEvo',
+    title: 'Buy TikTok Likes in Bangladesh',
     description:
       'Buy TikTok Likes in Bangladesh with TrendEvo. Improve video engagement, FYP visibility, creator trust, and social proof using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-tiktok-likes',

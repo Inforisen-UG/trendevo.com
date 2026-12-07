@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as youtubeSubscribersPageData } from '@/app/(subservice)/buy-youtube-subscribers/page-data';
 import YoutubeSubscribersCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import YoutubeSubscribersWhoShouldBuySection from './_components/who-should-buy-
 import YoutubeSubscribersWhyChooseSection from './_components/why-choose-section';
 import YoutubeSubscribersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: youtubeSubscribersPageData.seo.title,
   description: youtubeSubscribersPageData.seo.description,
-  alternates: {
-    canonical: youtubeSubscribersPageData.seo.canonical,
-  },
-};
+  canonical: youtubeSubscribersPageData.seo.canonical,
+});
 
 export default function YoutubeSubscribersPage() {
   return (

@@ -72,7 +72,7 @@ type SoundcloudFollowersPageData = {
 
 export const data: SoundcloudFollowersPageData = {
   seo: {
-    title: 'Buy SoundCloud Followers in Bangladesh | TrendEvo',
+    title: 'Buy SoundCloud Followers in Bangladesh',
     description:
       'Buy SoundCloud Followers in Bangladesh from TrendEvo. Grow your artist profile, build music credibility, and reach more listeners with bKash, Nagad, Rocket, and secure order tracking.',
     canonical: '/buy-soundcloud-followers',

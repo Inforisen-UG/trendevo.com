@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import FaqSection from '@/components/sections/faq-section';
 import { data as tiktokLikesPageData } from '@/app/(subservice)/buy-tiktok-likes/page-data';
@@ -10,13 +11,11 @@ import TiktokLikesWhoShouldBuySection from './_components/who-should-buy-section
 import TiktokLikesWhyChooseSection from './_components/why-choose-section';
 import TiktokLikesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
-  title: tiktokLikesPageData.seo.title,
-  description: tiktokLikesPageData.seo.description,
-  alternates: {
-    canonical: tiktokLikesPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: tiktokLikesPageData.seo.title,
+  description: tiktokLikesPageData.seo.description,
+  canonical: tiktokLikesPageData.seo.canonical,
+});
 
 export default function TiktokLikesPage() {
   return (

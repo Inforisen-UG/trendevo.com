@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: QuoraUpvotesPageData = {
   seo: {
-    title: 'Buy Quora Upvotes | TrendEvo',
+    title: 'Buy Quora Upvotes',
     description:
       'Buy real Quora upvotes at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-quora-upvotes',

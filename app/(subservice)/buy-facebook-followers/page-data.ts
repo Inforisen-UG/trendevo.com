@@ -69,7 +69,7 @@ type FacebookFollowersPageData = {
 
 export const data: FacebookFollowersPageData = {
   seo: {
-    title: 'Buy Facebook Followers in Bangladesh | TrendEvo',
+    title: 'Buy Facebook Followers in Bangladesh',
     description:
       'Buy Facebook Followers in Bangladesh from TrendEvo with fast delivery, affordable pricing, secure bKash, Nagad, Rocket payments, and trusted support.',
     canonical: '/buy-facebook-followers',

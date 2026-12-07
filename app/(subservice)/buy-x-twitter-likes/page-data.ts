@@ -74,7 +74,7 @@ type TwitterLikesPageData = {
 
 export const data: TwitterLikesPageData = {
   seo: {
-    title: 'Buy X (Twitter) Likes in Bangladesh | TrendEvo',
+    title: 'Buy X (Twitter) Likes in Bangladesh',
     description:
       'Buy X (Twitter) Likes in Bangladesh with TrendEvo. Improve tweet engagement, post credibility, and audience trust using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-x-twitter-likes',

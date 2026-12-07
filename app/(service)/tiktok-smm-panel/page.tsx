@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as tiktokSmmPanelPageData } from '@/app/(service)/tiktok-smm-panel/page-data';
@@ -9,13 +10,11 @@ import TiktokSmmPanelLeadingSection from './_components/leading-section';
 import TiktokSmmPanelSocialServiceSection from './_components/social-service-section';
 import TiktokSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: tiktokSmmPanelPageData.seo.title,
   description: tiktokSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: tiktokSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: tiktokSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

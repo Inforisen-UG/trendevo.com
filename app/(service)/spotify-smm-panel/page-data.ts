@@ -135,7 +135,7 @@ const spotifyFaqItems = [
 
 export const data: SpotifySmmPanelPageData = {
   seo: {
-    title: 'Best Spotify SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best Spotify SMM Panel in Bangladesh',
     description:
       'Promote your music with TrendEvo’s Spotify SMM Panel in Bangladesh. Buy Spotify plays, followers, monthly listeners, saves, and playlist growth using bKash, Nagad, and Rocket.',
     canonical: '/spotify-smm-panel',

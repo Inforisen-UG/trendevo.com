@@ -76,7 +76,7 @@ const smmPanelindiaFaqItems = [
 
 export const data: SmmPanelindiaPageData = {
   seo: {
-    title: 'SMM Panel India | TrendEvo',
+    title: 'SMM Panel India',
     description:
       'TrendEvo is a trusted SMM panel for Indian businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-india',

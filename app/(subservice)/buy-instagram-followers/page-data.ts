@@ -72,7 +72,7 @@ type InstagramFollowersPageData = {
 
 export const data: InstagramFollowersPageData = {
   seo: {
-    title: 'Buy Instagram Followers in Bangladesh | TrendEvo',
+    title: 'Buy Instagram Followers in Bangladesh',
     description:
       'Buy Instagram Followers in Bangladesh with TrendEvo. Grow profile trust, brand credibility, and audience presence using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-instagram-followers',

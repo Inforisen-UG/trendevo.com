@@ -76,7 +76,7 @@ const smmPanelpakistanFaqItems = [
 
 export const data: SmmPanelpakistanPageData = {
   seo: {
-    title: 'SMM Panel Pakistan | TrendEvo',
+    title: 'SMM Panel Pakistan',
     description:
       'TrendEvo is a trusted SMM panel for Pakistani businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-pakistan',

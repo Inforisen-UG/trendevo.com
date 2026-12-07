@@ -62,7 +62,7 @@ type ServicesPageData = {
 
 export const data: ServicesPageData = {
   seo: {
-    title: 'SMM Panel Services in Bangladesh | TrendEvo',
+    title: 'SMM Panel Services in Bangladesh',
     description:
       'TrendEvo provides reliable SMM panel services in Bangladesh for creators, businesses, agencies, freelancers, and resellers. Order Facebook, Instagram, YouTube, TikTok, Telegram, Spotify, and more from one dashboard.',
     canonical: '/services',

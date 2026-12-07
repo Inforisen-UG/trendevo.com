@@ -10,6 +10,7 @@ import {
 } from '@/components/analytics/google-tag-manager';
 import AiResourcesSection from '@/components/sections/ai-resources-section';
 import FooterSection from './(home)/_components/footer-section';
+import { defaultSiteMetadata } from '@/lib/seo/metadata';
 import { getSiteUrl } from '@/lib/site-url';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
@@ -26,17 +27,7 @@ const geistMono = Geist_Mono({
 
 const siteUrl = getSiteUrl();
 
-export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: 'Cheapest SMM Panel in Bangladesh Pay with bKash | TrendEvo',
-  description:
-    'TrendEvo is a trusted SMM Panel Bangladesh platform for Facebook, Instagram, YouTube, TikTok, and more. Pay easily with bKash, Nagad, or Rocket.',
-  alternates: {
-    types: {
-      'text/markdown': '/index.md',
-    },
-  },
-};
+export const metadata: Metadata = defaultSiteMetadata;
 
 export default function RootLayout({
   children,

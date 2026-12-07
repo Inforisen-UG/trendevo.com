@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import KickFollowersHeroSection from '@/app/(subservice)/buy-kick-followers/_com
 import KickFollowersOrderFormSection from '@/app/(subservice)/buy-kick-followers/_components/order-form-section';
 import KickFollowersWorkingProcessSection from '@/app/(subservice)/buy-kick-followers/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: kickFollowersPageData.seo.title,
   description: kickFollowersPageData.seo.description,
-};
+});
 
 export default function KickFollowersPage() {
   return (

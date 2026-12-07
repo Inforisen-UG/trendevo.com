@@ -209,7 +209,7 @@ export type {
 
 export const data: HomePageData = {
   seo: {
-    title: 'Cheapest SMM Panel in Bangladesh Pay with bKash | TrendEvo',
+    title: 'Cheapest SMM Panel in Bangladesh Pay with bKash',
     description:
       'TrendEvo is a trusted SMM Panel Bangladesh platform for Facebook, Instagram, YouTube, TikTok, and more. Pay easily with bKash, Nagad, or Rocket.',
     canonical: '/',

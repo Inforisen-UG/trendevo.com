@@ -92,7 +92,7 @@ const faqItems = [
 
 export const data: TwitchSmmPanelPageData = {
   seo: {
-    title: 'Twitch SMM Panel | TrendEvo',
+    title: 'Twitch SMM Panel',
     description:
       'TrendEvo helps Bangladeshi businesses grow their Twitch presence with real engagement, reliable results, and locally optimized strategies.',
     canonical: '/twitch-smm-panel',

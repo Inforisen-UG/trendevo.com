@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: VimeoFollowersPageData = {
   seo: {
-    title: 'Buy Vimeo Followers | TrendEvo',
+    title: 'Buy Vimeo Followers',
     description:
       'Buy real Vimeo followers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-vimeo-followers',

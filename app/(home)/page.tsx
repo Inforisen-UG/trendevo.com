@@ -18,14 +18,13 @@ import {
   buildOrganizationSchema,
   buildWebSiteSchema,
 } from '@/lib/seo/json-ld';
+import { createPageMetadata } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: homePageData.seo.title,
   description: homePageData.seo.description,
-  alternates: {
-    canonical: homePageData.seo.canonical,
-  },
-};
+  canonical: homePageData.seo.canonical,
+});
 
 export default function Home() {
   return (

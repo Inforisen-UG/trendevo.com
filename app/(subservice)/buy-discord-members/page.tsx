@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import DiscordMembersHeroSection from '@/app/(subservice)/buy-discord-members/_c
 import DiscordMembersOrderFormSection from '@/app/(subservice)/buy-discord-members/_components/order-form-section';
 import DiscordMembersWorkingProcessSection from '@/app/(subservice)/buy-discord-members/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: discordMembersPageData.seo.title,
   description: discordMembersPageData.seo.description,
-};
+});
 
 export default function DiscordMembersPage() {
   return (

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { faqCategories } from '@/app/faq/faq-content';
 import { data as faqPageData } from '@/app/faq/page-data';
 import FaqCategoryNav from './_components/faq-category-nav';
@@ -11,13 +12,11 @@ import { buildFaqPageSchema } from '@/lib/seo/json-ld';
 
 const faqSchemaItems = faqCategories.flatMap((category) => category.items);
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: faqPageData.seo.title,
   description: faqPageData.seo.description,
-  alternates: {
-    canonical: faqPageData.seo.canonical,
-  },
-};
+  canonical: faqPageData.seo.canonical,
+});
 
 export default function FaqPage() {
   return (

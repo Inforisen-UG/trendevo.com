@@ -72,7 +72,7 @@ type TiktokFollowersPageData = {
 
 export const data: TiktokFollowersPageData = {
   seo: {
-    title: 'Buy TikTok Followers in Bangladesh | TrendEvo',
+    title: 'Buy TikTok Followers in Bangladesh',
     description:
       'Buy TikTok Followers in Bangladesh with TrendEvo. Build profile trust, creator credibility, and audience growth using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-tiktok-followers',

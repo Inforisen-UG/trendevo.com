@@ -76,7 +76,7 @@ const smmPanelnigeriaFaqItems = [
 
 export const data: SmmPanelnigeriaPageData = {
   seo: {
-    title: 'SMM Panel Nigeria | TrendEvo',
+    title: 'SMM Panel Nigeria',
     description:
       'TrendEvo is a trusted SMM panel for Nigerian businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-nigeria',

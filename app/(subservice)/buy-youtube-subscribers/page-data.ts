@@ -72,7 +72,7 @@ type YoutubeSubscribersPageData = {
 
 export const data: YoutubeSubscribersPageData = {
   seo: {
-    title: 'Buy YouTube Subscribers in Bangladesh | TrendEvo',
+    title: 'Buy YouTube Subscribers in Bangladesh',
     description:
       'Buy YouTube Subscribers in Bangladesh with TrendEvo. Build channel trust, creator credibility, and audience growth using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-youtube-subscribers',

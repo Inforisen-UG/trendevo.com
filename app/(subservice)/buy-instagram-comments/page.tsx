@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as instagramCommentsPageData } from '@/app/(subservice)/buy-instagram-comments/page-data';
 import InstagramCommentsCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import InstagramCommentsWhoShouldBuySection from './_components/who-should-buy-s
 import InstagramCommentsWhyChooseSection from './_components/why-choose-section';
 import InstagramCommentsWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: instagramCommentsPageData.seo.title,
   description: instagramCommentsPageData.seo.description,
-  alternates: {
-    canonical: instagramCommentsPageData.seo.canonical,
-  },
-};
+  canonical: instagramCommentsPageData.seo.canonical,
+});
 
 export default function InstagramCommentsPage() {
   return (

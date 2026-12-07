@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as instagramSharesPageData } from '@/app/(subservice)/buy-instagram-shares/page-data';
 import InstagramSharesCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import InstagramSharesWhoShouldBuySection from './_components/who-should-buy-sec
 import InstagramSharesWhyChooseSection from './_components/why-choose-section';
 import InstagramSharesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: instagramSharesPageData.seo.title,
   description: instagramSharesPageData.seo.description,
-  alternates: {
-    canonical: instagramSharesPageData.seo.canonical,
-  },
-};
+  canonical: instagramSharesPageData.seo.canonical,
+});
 
 export default function InstagramSharesPage() {
   return (

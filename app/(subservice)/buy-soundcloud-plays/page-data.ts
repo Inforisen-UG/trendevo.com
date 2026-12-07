@@ -72,7 +72,7 @@ type SoundcloudPlaysPageData = {
 
 export const data: SoundcloudPlaysPageData = {
   seo: {
-    title: 'Buy SoundCloud Plays in Bangladesh | TrendEvo',
+    title: 'Buy SoundCloud Plays in Bangladesh',
     description:
       'Buy SoundCloud Plays in Bangladesh from TrendEvo. Boost track visibility, improve music reach, and grow listener activity with bKash, Nagad, Rocket, and secure order tracking.',
     canonical: '/buy-soundcloud-plays',

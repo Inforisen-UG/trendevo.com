@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as instagramAutoLikesPageData } from '@/app/(subservice)/buy-instagram-auto-likes/page-data';
 import InstagramAutoLikesCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import InstagramAutoLikesWhoShouldBuySection from './_components/who-should-buy-
 import InstagramAutoLikesWhyChooseSection from './_components/why-choose-section';
 import InstagramAutoLikesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: instagramAutoLikesPageData.seo.title,
   description: instagramAutoLikesPageData.seo.description,
-  alternates: {
-    canonical: instagramAutoLikesPageData.seo.canonical,
-  },
-};
+  canonical: instagramAutoLikesPageData.seo.canonical,
+});
 
 export default function InstagramAutoLikesPage() {
   return (

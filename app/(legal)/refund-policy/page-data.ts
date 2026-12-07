@@ -21,7 +21,7 @@ type RefundPolicyPageData = {
 
 export const data: RefundPolicyPageData = {
   seo: {
-    title: 'Refund Policy | TrendEvo',
+    title: 'Refund Policy',
     description:
       'Read the TrendEvo Refund Policy to understand when refunds apply, how to request one, and what to expect from our support team.',
     canonical: '/refund-policy',

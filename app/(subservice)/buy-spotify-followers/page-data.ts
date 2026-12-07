@@ -72,7 +72,7 @@ type SpotifyFollowersPageData = {
 
 export const data: SpotifyFollowersPageData = {
   seo: {
-    title: 'Buy Spotify Followers in Bangladesh | TrendEvo',
+    title: 'Buy Spotify Followers in Bangladesh',
     description:
       'Buy Spotify followers in Bangladesh from TrendEvo. Grow artist credibility, profile authority, and music visibility with bKash, Nagad, and Rocket.',
     canonical: '/buy-spotify-followers',

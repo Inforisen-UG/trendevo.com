@@ -72,7 +72,7 @@ type FacebookCommentsPageData = {
 
 export const data: FacebookCommentsPageData = {
   seo: {
-    title: 'Buy Facebook Comments in Bangladesh | TrendEvo',
+    title: 'Buy Facebook Comments in Bangladesh',
     description:
       'Buy Facebook Comments in Bangladesh with TrendEvo. Improve post engagement, social proof, and campaign interaction using bKash, Nagad, Rocket, and secure order tracking.',
     canonical: '/buy-facebook-comments',

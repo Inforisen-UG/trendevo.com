@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as facebookFollowersPageData } from '@/app/(subservice)/buy-facebook-followers/page-data';
 import FacebookPageFollowersCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import FacebookFollowersWhoShouldBuySection from './_components/who-should-buy-s
 import FacebookFollowersWhyChooseSection from './_components/why-choose-section';
 import FacebookPageFollowersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: facebookFollowersPageData.seo.title,
   description: facebookFollowersPageData.seo.description,
-  alternates: {
-    canonical: facebookFollowersPageData.seo.canonical,
-  },
-};
+  canonical: facebookFollowersPageData.seo.canonical,
+});
 
 export default function FacebookPageFollowersPage() {
   return (

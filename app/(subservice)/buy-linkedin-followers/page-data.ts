@@ -72,7 +72,7 @@ type LinkedinFollowersPageData = {
 
 export const data: LinkedinFollowersPageData = {
   seo: {
-    title: 'Buy LinkedIn Followers in Bangladesh | TrendEvo',
+    title: 'Buy LinkedIn Followers in Bangladesh',
     description:
       'Buy LinkedIn Followers in Bangladesh from TrendEvo. Grow professional credibility, company page trust, and B2B visibility with bKash, Nagad, Rocket.',
     canonical: '/buy-linkedin-followers',

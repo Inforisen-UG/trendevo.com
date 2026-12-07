@@ -21,7 +21,7 @@ type TermsOfServicePageData = {
 
 export const data: TermsOfServicePageData = {
   seo: {
-    title: 'Terms of Service | TrendEvo',
+    title: 'Terms of Service',
     description:
       'Read the TrendEvo Terms of Service before creating an account or placing an order. Plain-language rules for using our SMM panel.',
     canonical: '/terms-of-service',

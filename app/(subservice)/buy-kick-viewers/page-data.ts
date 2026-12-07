@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: KickViewersPageData = {
   seo: {
-    title: 'Buy Kick Viewers | TrendEvo',
+    title: 'Buy Kick Viewers',
     description:
       'Buy real Kick viewers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-kick-viewers',

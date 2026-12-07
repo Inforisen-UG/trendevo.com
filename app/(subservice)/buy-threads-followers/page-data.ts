@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: ThreadsFollowersPageData = {
   seo: {
-    title: 'Buy Threads Followers | TrendEvo',
+    title: 'Buy Threads Followers',
     description:
       'Buy real Threads followers at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-threads-followers',

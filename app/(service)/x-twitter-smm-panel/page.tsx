@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as xTwitterSmmPanelPageData } from '@/app/(service)/x-twitter-smm-panel/page-data';
@@ -9,13 +10,11 @@ import XTwitterSmmPanelLeadingSection from './_components/leading-section';
 import XTwitterSmmPanelSocialServiceSection from './_components/social-service-section';
 import XTwitterSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: xTwitterSmmPanelPageData.seo.title,
   description: xTwitterSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: xTwitterSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: xTwitterSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

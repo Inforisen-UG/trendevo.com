@@ -72,7 +72,7 @@ type YoutubeCommentsPageData = {
 
 export const data: YoutubeCommentsPageData = {
   seo: {
-    title: 'Buy YouTube Comments in Bangladesh | TrendEvo',
+    title: 'Buy YouTube Comments in Bangladesh',
     description:
       'Buy YouTube Comments in Bangladesh with TrendEvo. Build video discussion, viewer trust, and stronger engagement using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-youtube-comments',

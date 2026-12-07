@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import { buildServiceProvider } from '@/lib/seo/json-ld';
 import FaqSection from '@/components/sections/faq-section';
 import { data as telegramSmmPanelPageData } from '@/app/(service)/telegram-smm-panel/page-data';
@@ -9,13 +10,11 @@ import TelegramSmmPanelLeadingSection from './_components/leading-section';
 import TelegramSmmPanelSocialServiceSection from './_components/social-service-section';
 import TelegramSmmPanelWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: telegramSmmPanelPageData.seo.title,
   description: telegramSmmPanelPageData.seo.description,
-  alternates: {
-    canonical: telegramSmmPanelPageData.seo.canonical,
-  },
-};
+  canonical: telegramSmmPanelPageData.seo.canonical,
+});
 
 const schema = {
   '@context': 'https://schema.org',

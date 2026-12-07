@@ -76,7 +76,7 @@ const smmPanelindonesiaFaqItems = [
 
 export const data: SmmPanelindonesiaPageData = {
   seo: {
-    title: 'SMM Panel Indonesia | TrendEvo',
+    title: 'SMM Panel Indonesia',
     description:
       'TrendEvo is a trusted SMM panel for Indonesian businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-indonesia',

@@ -72,7 +72,7 @@ type SnapchatFollowersPageData = {
 
 export const data: SnapchatFollowersPageData = {
   seo: {
-    title: 'Buy Snapchat Followers in Bangladesh | TrendEvo',
+    title: 'Buy Snapchat Followers in Bangladesh',
     description:
       'Buy Snapchat Followers in Bangladesh from TrendEvo. Grow your Snapchat profile, boost creator presence, and build stronger social proof with bKash, Nagad, Rocket, and secure order tracking.',
     canonical: '/buy-snapchat-followers',

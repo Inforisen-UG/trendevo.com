@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as youtubeLikesPageData } from '@/app/(subservice)/buy-youtube-likes/page-data';
 import YoutubeLikesCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import YoutubeLikesWhoShouldBuySection from './_components/who-should-buy-sectio
 import YoutubeLikesWhyChooseSection from './_components/why-choose-section';
 import YoutubeLikesWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: youtubeLikesPageData.seo.title,
   description: youtubeLikesPageData.seo.description,
-  alternates: {
-    canonical: youtubeLikesPageData.seo.canonical,
-  },
-};
+  canonical: youtubeLikesPageData.seo.canonical,
+});
 
 export default function YoutubeLikesPage() {
   return (

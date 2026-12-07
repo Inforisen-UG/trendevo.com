@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as instagramStoryViewsPageData } from '@/app/(subservice)/buy-instagram-story-views/page-data';
 import InstagramStoryViewsCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import InstagramStoryViewsWhoShouldBuySection from './_components/who-should-buy
 import InstagramStoryViewsWhyChooseSection from './_components/why-choose-section';
 import InstagramStoryViewsWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: instagramStoryViewsPageData.seo.title,
   description: instagramStoryViewsPageData.seo.description,
-  alternates: {
-    canonical: instagramStoryViewsPageData.seo.canonical,
-  },
-};
+  canonical: instagramStoryViewsPageData.seo.canonical,
+});
 
 export default function InstagramStoryViewsPage() {
   return (

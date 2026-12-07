@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import ThreadsFollowersHeroSection from '@/app/(subservice)/buy-threads-follower
 import ThreadsFollowersOrderFormSection from '@/app/(subservice)/buy-threads-followers/_components/order-form-section';
 import ThreadsFollowersWorkingProcessSection from '@/app/(subservice)/buy-threads-followers/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: threadsFollowersPageData.seo.title,
   description: threadsFollowersPageData.seo.description,
-};
+});
 
 export default function ThreadsFollowersPage() {
   return (

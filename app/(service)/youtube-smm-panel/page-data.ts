@@ -135,7 +135,7 @@ const youtubeFaqItems = [
 
 export const data: YoutubeSmmPanelPageData = {
   seo: {
-    title: 'Best YouTube SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best YouTube SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s YouTube SMM Panel in Bangladesh. Buy subscribers, views, likes, comments, watch time, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/youtube-smm-panel',

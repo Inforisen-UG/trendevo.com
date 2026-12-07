@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import CtaSection from '@/components/sections/cta-section';
@@ -21,20 +22,20 @@ export async function generateMetadata({
   const authorPage = await getAuthorPage(slug, 1, 1);
 
   if (!authorPage) {
-    return {
-      title: 'Author | TrendEvo',
+    return createPageMetadata({
+      title: 'Author',
       description: 'Read articles from TrendEvo blog authors.',
-    };
+    });
   }
 
   const { author } = authorPage;
 
-  return {
-    title: `${author.name} | TrendEvo Blog Author`,
+  return createPageMetadata({
+    title: `${author.name} | Blog Author`,
     description:
       author.bio ||
       `Read recently posted blogs by ${author.name}, ${author.designation} at TrendEvo.`,
-  };
+  });
 }
 
 export default async function AuthorPage({

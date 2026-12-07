@@ -60,7 +60,7 @@ const youtubeReelVideoId = 'LXb3EKWsInQ';
 
 export const data: DiscordAccountPageData = {
   seo: {
-    title: 'Buy Discord Account | TrendEvo',
+    title: 'Buy Discord Account',
     description:
       'Buy real Discord accounts at affordable prices. Fast delivery, secure checkout, and 24/7 support from TrendEvo in Bangladesh.',
     canonical: '/buy-discord-account',

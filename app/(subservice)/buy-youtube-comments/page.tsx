@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import { data as youtubeCommentsPageData } from '@/app/(subservice)/buy-youtube-comments/page-data';
 import YoutubeCommentsCtaSection from './_components/cta-section';
@@ -10,13 +11,11 @@ import YoutubeCommentsWhoShouldBuySection from './_components/who-should-buy-sec
 import YoutubeCommentsWhyChooseSection from './_components/why-choose-section';
 import YoutubeCommentsWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: youtubeCommentsPageData.seo.title,
   description: youtubeCommentsPageData.seo.description,
-  alternates: {
-    canonical: youtubeCommentsPageData.seo.canonical,
-  },
-};
+  canonical: youtubeCommentsPageData.seo.canonical,
+});
 
 export default function YoutubeCommentsPage() {
   return (

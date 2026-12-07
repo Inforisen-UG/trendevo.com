@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import VimeoFollowersHeroSection from '@/app/(subservice)/buy-vimeo-followers/_c
 import VimeoFollowersOrderFormSection from '@/app/(subservice)/buy-vimeo-followers/_components/order-form-section';
 import VimeoFollowersWorkingProcessSection from '@/app/(subservice)/buy-vimeo-followers/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: vimeoFollowersPageData.seo.title,
   description: vimeoFollowersPageData.seo.description,
-};
+});
 
 export default function VimeoFollowersPage() {
   return (

@@ -135,7 +135,7 @@ const instagramFaqItems = [
 
 export const data: InstagramSmmPanelPageData = {
   seo: {
-    title: 'Best Instagram SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best Instagram SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s Instagram SMM Panel in Bangladesh. Buy followers, likes, Reels views, story views, saves, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/instagram-smm-panel',

@@ -21,7 +21,7 @@ type PrivacyPolicyPageData = {
 
 export const data: PrivacyPolicyPageData = {
   seo: {
-    title: 'Privacy Policy | TrendEvo',
+    title: 'Privacy Policy',
     description:
       'Read the TrendEvo Privacy Policy to understand what personal data we collect, how we use it, who we share it with, and your rights.',
     canonical: '/privacy-policy',

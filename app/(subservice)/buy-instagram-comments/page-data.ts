@@ -72,7 +72,7 @@ type InstagramCommentsPageData = {
 
 export const data: InstagramCommentsPageData = {
   seo: {
-    title: 'Buy Instagram Comments in Bangladesh | TrendEvo',
+    title: 'Buy Instagram Comments in Bangladesh',
     description:
       'Buy Instagram Comments in Bangladesh with TrendEvo. Increase post discussions, Reels interaction, and brand trust using bKash, Nagad, Rocket, and secure orders.',
     canonical: '/buy-instagram-comments',

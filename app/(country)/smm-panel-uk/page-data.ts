@@ -76,7 +76,7 @@ const smmPanelUkFaqItems = [
 
 export const data: SmmPanelUkPageData = {
   seo: {
-    title: 'SMM Panel UK | TrendEvo',
+    title: 'SMM Panel UK',
     description:
       'TrendEvo is a trusted SMM panel for UK businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-uk',

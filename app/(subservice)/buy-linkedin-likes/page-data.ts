@@ -72,7 +72,7 @@ type LinkedinLikesPageData = {
 
 export const data: LinkedinLikesPageData = {
   seo: {
-    title: 'Buy LinkedIn Likes in Bangladesh | TrendEvo',
+    title: 'Buy LinkedIn Likes in Bangladesh',
     description:
       'Buy LinkedIn Likes in Bangladesh from TrendEvo. Boost post engagement, professional credibility, B2B content visibility, and brand trust with bKash, Nagad, Rocket.',
     canonical: '/buy-linkedin-likes',

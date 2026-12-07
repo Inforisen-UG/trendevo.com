@@ -72,7 +72,7 @@ type SpotifyPlaysPageData = {
 
 export const data: SpotifyPlaysPageData = {
   seo: {
-    title: 'Buy Spotify Plays in Bangladesh | TrendEvo',
+    title: 'Buy Spotify Plays in Bangladesh',
     description:
       'Buy Spotify plays in Bangladesh from TrendEvo. Increase track visibility, streaming activity, and music reach with bKash, Nagad, and Rocket.',
     canonical: '/buy-spotify-plays',

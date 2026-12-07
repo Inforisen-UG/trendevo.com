@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import ServiceLeading from '@/components/sections/service-leading';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
@@ -9,10 +10,10 @@ import TwitchFollowersHeroSection from '@/app/(subservice)/buy-twitch-followers/
 import TwitchFollowersOrderFormSection from '@/app/(subservice)/buy-twitch-followers/_components/order-form-section';
 import TwitchFollowersWorkingProcessSection from '@/app/(subservice)/buy-twitch-followers/_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: twitchFollowersPageData.seo.title,
   description: twitchFollowersPageData.seo.description,
-};
+});
 
 export default function TwitchFollowersPage() {
   return (

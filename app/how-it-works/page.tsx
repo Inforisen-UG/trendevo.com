@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import { data as howItWorksPageData } from '@/app/how-it-works/page-data';
 import HowItWorksContentSection from './_components/content-section';
@@ -8,13 +9,11 @@ import HowItWorksProcessSection from './_components/working-process-section';
 import JsonLdScript from '@/components/seo/json-ld-script';
 import { buildHowToSchema } from '@/lib/seo/json-ld';
 
-export const metadata: Metadata = {
-  title: howItWorksPageData.seo.title,
-  description: howItWorksPageData.seo.description,
-  alternates: {
-    canonical: howItWorksPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: howItWorksPageData.seo.title,
+  description: howItWorksPageData.seo.description,
+  canonical: howItWorksPageData.seo.canonical,
+});
 
 export default function HowItWorksPage() {
   return (

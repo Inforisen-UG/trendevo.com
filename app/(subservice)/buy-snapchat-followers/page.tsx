@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createPageMetadata } from '@/lib/seo/metadata';
 import FaqSection from '@/components/sections/faq-section';
 import FetchedTestimonialsSection from '@/components/sections/fetched-testimonials-section';
 import { createSubserviceTestimonials } from '@/lib/subservice-testimonials';
@@ -12,13 +13,11 @@ import SnapchatFollowersWhoShouldBuySection from './_components/who-should-buy-s
 import SnapchatFollowersWhyChooseSection from './_components/why-choose-section';
 import SnapchatFollowersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: snapchatFollowersPageData.seo.title,
   description: snapchatFollowersPageData.seo.description,
-  alternates: {
-    canonical: snapchatFollowersPageData.seo.canonical,
-  },
-};
+  canonical: snapchatFollowersPageData.seo.canonical,
+});
 
 export default function SnapchatFollowersPage() {
   return (

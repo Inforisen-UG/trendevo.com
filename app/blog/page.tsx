@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import { permanentRedirect } from 'next/navigation';
 import BlogGridSection from '@/app/blog/_components/blog-grid-section';
@@ -27,15 +28,13 @@ export async function generateMetadata({
   const listPage = resolved === 'redirect' ? 1 : resolved;
 
   const title =
-    listPage > 1 ? `Blog — Page ${listPage} | TrendEvo` : 'Blog | TrendEvo';
+    listPage > 1 ? `Blog — Page ${listPage}` : 'Blog';
 
-  return {
+  return createPageMetadata({
     title,
     description: BLOG_LIST_DESCRIPTION,
-    alternates: {
-      canonical: BLOG_LIST_CANONICAL_PATH,
-    },
-  };
+    canonical: BLOG_LIST_CANONICAL_PATH,
+  });
 }
 
 export default async function BlogPage({ searchParams }: BlogPageProps) {

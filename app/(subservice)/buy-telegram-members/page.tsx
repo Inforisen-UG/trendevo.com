@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import FaqSection from '@/components/sections/faq-section';
 import { data as telegramMembersPageData } from '@/app/(subservice)/buy-telegram-members/page-data';
@@ -10,13 +11,11 @@ import TelegramMembersWhoShouldBuySection from './_components/who-should-buy-sec
 import TelegramMembersWhyChooseSection from './_components/why-choose-section';
 import TelegramMembersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
-  title: telegramMembersPageData.seo.title,
-  description: telegramMembersPageData.seo.description,
-  alternates: {
-    canonical: telegramMembersPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: telegramMembersPageData.seo.title,
+  description: telegramMembersPageData.seo.description,
+  canonical: telegramMembersPageData.seo.canonical,
+});
 
 export default function TelegramMembersPage() {
   return (

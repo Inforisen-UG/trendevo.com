@@ -135,7 +135,7 @@ const tiktokFaqItems = [
 
 export const data: TiktokSmmPanelPageData = {
   seo: {
-    title: 'Best TikTok SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best TikTok SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s TikTok SMM Panel in Bangladesh. Buy followers, likes, views, comments, shares, and engagement with bKash, Nagad, and Rocket.',
     canonical: '/tiktok-smm-panel',

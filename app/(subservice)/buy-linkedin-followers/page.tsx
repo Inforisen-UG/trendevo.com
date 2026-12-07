@@ -1,3 +1,4 @@
+import { createPageMetadata } from '@/lib/seo/metadata';
 import type { Metadata } from 'next';
 import FaqSection from '@/components/sections/faq-section';
 import { data as linkedinFollowersPageData } from '@/app/(subservice)/buy-linkedin-followers/page-data';
@@ -10,13 +11,11 @@ import LinkedinFollowersWhoShouldBuySection from './_components/who-should-buy-s
 import LinkedinFollowersWhyChooseSection from './_components/why-choose-section';
 import LinkedinFollowersWorkingProcessSection from './_components/working-process-section';
 
-export const metadata: Metadata = {
-  title: linkedinFollowersPageData.seo.title,
-  description: linkedinFollowersPageData.seo.description,
-  alternates: {
-    canonical: linkedinFollowersPageData.seo.canonical,
-  },
-};
+export const metadata: Metadata = createPageMetadata({
+  title: linkedinFollowersPageData.seo.title,
+  description: linkedinFollowersPageData.seo.description,
+  canonical: linkedinFollowersPageData.seo.canonical,
+});
 
 export default function LinkedinFollowersPage() {
   return (

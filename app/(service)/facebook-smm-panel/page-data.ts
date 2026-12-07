@@ -135,7 +135,7 @@ const facebookFaqItems = [
 
 export const data: FacebookSmmPanelPageData = {
   seo: {
-    title: 'Best Facebook SMM Panel in Bangladesh | TrendEvo',
+    title: 'Best Facebook SMM Panel in Bangladesh',
     description:
       'Grow with TrendEvo’s Facebook SMM Panel in Bangladesh. Buy likes, followers, comments, shares, and views with bKash, Nagad, and Rocket.',
     canonical: '/facebook-smm-panel',

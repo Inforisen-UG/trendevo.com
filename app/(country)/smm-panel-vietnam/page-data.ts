@@ -76,7 +76,7 @@ const smmPanelVietnamFaqItems = [
 
 export const data: SmmPanelVietnamPageData = {
   seo: {
-    title: 'SMM Panel Vietnam | TrendEvo',
+    title: 'SMM Panel Vietnam',
     description:
       'TrendEvo is a trusted SMM panel for Vietnamese businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-vietnam',

@@ -76,7 +76,7 @@ const smmPanelthailandFaqItems = [
 
 export const data: SmmPanelthailandPageData = {
   seo: {
-    title: 'SMM Panel Thailand | TrendEvo',
+    title: 'SMM Panel Thailand',
     description:
       'TrendEvo is a trusted SMM panel for Thai businesses and creators. Get fast, reliable, and affordable social media marketing services across Facebook, Instagram, TikTok, and YouTube.',
     canonical: '/smm-panel-thailand',

@@ -53,12 +53,19 @@ function ServicesCategoryList({
   onActiveGroupChange,
   onNavigate,
   className,
+  interaction = 'desktop',
 }: {
   activeGroupId: string | null;
   onActiveGroupChange: (id: string | null) => void;
   onNavigate?: () => void;
   className?: string;
+  interaction?: 'desktop' | 'mobile';
 }) {
+  const isMobile = interaction === 'mobile';
+
+  const handleCategoryActivate = (groupId: string) => {
+    onActiveGroupChange(activeGroupId === groupId ? null : groupId);
+  };
   return (
     <ul className={cn('flex flex-col py-2', className)}>
       {servicesNavGroups.map((group) => {
@@ -81,19 +88,49 @@ function ServicesCategoryList({
           );
         }
 
+        if (group.href && hasChildren && isMobile) {
+          return (
+            <li key={group.id}>
+              <button
+                type="button"
+                onClick={() => handleCategoryActivate(group.id)}
+                className={categoryRowClassName(isActive)}
+              >
+                <GroupIcon group={group} />
+                <span className="flex-1 text-left">{group.label}</span>
+                <ChevronDown
+                  className={cn(
+                    'size-4 shrink-0 text-[#8a94a8] transition-transform dark:text-[#9ca3af]',
+                    isActive && 'rotate-180',
+                  )}
+                />
+              </button>
+              {isActive ? (
+                <ServicesSubmenu
+                  groupId={group.id}
+                  onNavigate={onNavigate}
+                  className="border-t border-[#f0d8ff]/70 bg-[#fdf6ff]/50 px-1 pb-2 dark:border-white/10 dark:bg-white/[0.02]"
+                />
+              ) : null}
+            </li>
+          );
+        }
+
         if (group.href) {
           return (
             <li key={group.id}>
               <Link
                 href={group.href}
-                onMouseEnter={() => onActiveGroupChange(group.id)}
-                onFocus={() => onActiveGroupChange(group.id)}
+                onMouseEnter={
+                  isMobile ? undefined : () => onActiveGroupChange(group.id)
+                }
+                onFocus={isMobile ? undefined : () => onActiveGroupChange(group.id)}
                 onClick={onNavigate}
                 className={categoryRowClassName(isActive)}
               >
                 <GroupIcon group={group} />
                 <span className="flex-1">{group.label}</span>
-                {hasChildren ? (
+                {hasChildren && !isMobile ? (
                   <ChevronRight className="size-4 shrink-0 text-[#8a94a8] dark:text-[#9ca3af]" />
                 ) : null}
               </Link>
@@ -105,17 +142,39 @@ function ServicesCategoryList({
           <li key={group.id}>
             <button
               type="button"
-              onMouseEnter={() => onActiveGroupChange(group.id)}
-              onFocus={() => onActiveGroupChange(group.id)}
-              onClick={() => onActiveGroupChange(group.id)}
+              onMouseEnter={
+                isMobile ? undefined : () => onActiveGroupChange(group.id)
+              }
+              onFocus={isMobile ? undefined : () => onActiveGroupChange(group.id)}
+              onClick={() =>
+                isMobile
+                  ? handleCategoryActivate(group.id)
+                  : onActiveGroupChange(group.id)
+              }
               className={categoryRowClassName(isActive)}
             >
               <GroupIcon group={group} />
-              <span className="flex-1">{group.label}</span>
+              <span className="flex-1 text-left">{group.label}</span>
               {hasChildren ? (
-                <ChevronRight className="size-4 shrink-0 text-[#8a94a8] dark:text-[#9ca3af]" />
+                isMobile ? (
+                  <ChevronDown
+                    className={cn(
+                      'size-4 shrink-0 text-[#8a94a8] transition-transform dark:text-[#9ca3af]',
+                      isActive && 'rotate-180',
+                    )}
+                  />
+                ) : (
+                  <ChevronRight className="size-4 shrink-0 text-[#8a94a8] dark:text-[#9ca3af]" />
+                )
               ) : null}
             </button>
+            {isMobile && hasChildren && isActive ? (
+              <ServicesSubmenu
+                groupId={group.id}
+                onNavigate={onNavigate}
+                className="border-t border-[#f0d8ff]/70 bg-[#fdf6ff]/50 px-1 pb-2 dark:border-white/10 dark:bg-white/[0.02]"
+              />
+            ) : null}
           </li>
         );
       })}
@@ -255,7 +314,7 @@ export function ServicesNavMobile({
   index: number;
 }) {
   const [expanded, setExpanded] = useState(false);
-  const [activeGroupId, setActiveGroupId] = useState<string | null>('instagram');
+  const [activeGroupId, setActiveGroupId] = useState<string | null>(null);
   const isActive = isServicesNavActive(pathname);
 
   return (
@@ -309,11 +368,9 @@ export function ServicesNavMobile({
             activeGroupId={activeGroupId}
             onActiveGroupChange={setActiveGroupId}
             onNavigate={onNavigate}
-            className="rounded-lg bg-white/80 ring-1 ring-[#f0d8ff]/80 dark:bg-white/[0.04] dark:ring-white/10"
+            interaction="mobile"
+            className="max-h-[min(58dvh,520px)] overflow-y-auto overscroll-contain rounded-lg bg-white/80 ring-1 ring-[#f0d8ff]/80 dark:bg-white/[0.04] dark:ring-white/10"
           />
-          <div className="mt-2 rounded-lg bg-white/80 ring-1 ring-[#f0d8ff]/80 dark:bg-white/[0.04] dark:ring-white/10">
-            <ServicesSubmenu groupId={activeGroupId} onNavigate={onNavigate} />
-          </div>
         </div>
       ) : null}
     </li>

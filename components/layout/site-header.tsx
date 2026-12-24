@@ -42,8 +42,8 @@ function isNavLinkActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-function MenuIcon({ open, light = false }: { open: boolean; light?: boolean }) {
-  const barColor = light ? 'bg-white' : 'bg-[#343e56] dark:bg-white';
+function MenuIcon({ open }: { open: boolean }) {
+  const barColor = open ? 'bg-white' : 'bg-[#343e56] dark:bg-white';
 
   return (
     <span
@@ -122,14 +122,19 @@ export default function SiteHeader({ className }: { className?: string }) {
         className,
       )}
     >
-      <div className="container flex h-[80px] items-center justify-between">
-        <Link href="/" className="relative h-14 w-[176px] shrink-0 sm:h-16 sm:w-[200px]">
+      <div className="container flex h-[80px] items-center justify-between gap-3 max-[1099px]:gap-2 max-[1099px]:!pl-0 max-[1099px]:!pr-4">
+        <Link
+          href="/"
+          className="inline-flex max-[1099px]:-ml-2 shrink-0 items-center justify-start leading-none min-[1100px]:ml-0"
+        >
           <Image
             src="/images/icons/site-logo.png"
             alt="TrendEvo"
-            fill
-            className="object-contain object-left"
+            width={1376}
+            height={419}
             priority
+            className="h-16 w-auto min-[1100px]:h-[4.5rem]"
+            sizes="(min-width: 1100px) 240px, 210px"
           />
         </Link>
 
@@ -168,7 +173,7 @@ export default function SiteHeader({ className }: { className?: string }) {
           })}
         </nav>
 
-        <div className="flex items-center gap-3 min-[1100px]:gap-6">
+        <div className="flex shrink-0 items-center gap-2 min-[1100px]:gap-6">
           <div className="hidden items-center gap-4 min-[1100px]:flex">
             <ThemeToggle />
             <div className="inline-flex h-[44px] shrink-0 rounded-[10px]">
@@ -192,13 +197,15 @@ export default function SiteHeader({ className }: { className?: string }) {
             aria-controls="mobile-nav"
             onClick={() => setMobileOpen((open) => !open)}
             className={cn(
-              'flex size-10 cursor-pointer items-center justify-center rounded-[10px] border transition-all duration-300 min-[1100px]:hidden',
+              'flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-[10px] border transition-all duration-300 min-[1100px]:hidden',
               mobileOpen
                 ? 'border-[#d181ff]/50 bg-brand-gradient shadow-[0_4px_16px_rgba(209,129,255,0.35)]'
-                : 'border-[#d57ff9]/30 bg-white/60 dark:border-white/15 dark:bg-white/[0.07] dark:backdrop-blur-[10px]',
+                : showHeaderBg
+                  ? 'border-[#d57ff9]/30 bg-white/60 dark:border-white/15 dark:bg-white/[0.07] dark:backdrop-blur-[10px]'
+                  : 'border-[#d57ff9]/35 bg-white/75 backdrop-blur-md dark:border-white/20 dark:bg-black/25',
             )}
           >
-            <MenuIcon open={mobileOpen} light={mobileOpen} />
+            <MenuIcon open={mobileOpen} />
           </button>
         </div>
       </div>
@@ -220,18 +227,18 @@ export default function SiteHeader({ className }: { className?: string }) {
         className={cn(
           'fixed top-[80px] right-0 left-0 z-50 overflow-hidden border-t border-[#f0d8ff]/80 bg-gradient-to-b from-white/95 via-[#fdf6ff]/95 to-[#f8efff]/95 shadow-[0_20px_50px_rgba(143,42,205,0.12)] backdrop-blur-xl transition-[max-height,opacity,transform] duration-300 ease-out min-[1100px]:hidden dark:border-white/10 dark:from-[#1a0f22]/98 dark:via-[#150a1c]/98 dark:to-[#110816]/98 dark:shadow-[0_20px_50px_rgba(0,0,0,0.45)]',
           mobileOpen
-            ? 'max-h-[calc(100dvh-80px)] translate-y-0 opacity-100'
-            : 'max-h-0 -translate-y-2 opacity-0 pointer-events-none',
+            ? 'max-h-[calc(100dvh-80px)] translate-y-0 overflow-y-auto overscroll-contain opacity-100'
+            : 'max-h-0 -translate-y-2 overflow-hidden opacity-0 pointer-events-none',
         )}
       >
-        <nav className="container flex max-h-[calc(100dvh-80px)] flex-col overflow-y-auto px-1 py-5 sm:px-0 sm:py-6">
+        <nav className="container flex min-h-0 flex-col px-1 py-5 sm:px-0 sm:py-6">
           <div className="mb-4 px-2 sm:mb-5">
             <p className="text-gradient text-xs font-semibold uppercase tracking-[0.2em]">
               Navigation
             </p>
           </div>
 
-          <ul className="overflow-hidden rounded-2xl bg-white/75 ring-1 ring-[#f0d8ff] dark:bg-white/[0.06] dark:ring-white/10">
+          <ul className="rounded-2xl bg-white/75 ring-1 ring-[#f0d8ff] dark:bg-white/[0.06] dark:ring-white/10">
             <li
               className={cn(
                 'border-b border-[#f0d8ff]/70 transition-[opacity,transform] duration-300 ease-out dark:border-white/10',

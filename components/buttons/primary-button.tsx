@@ -60,7 +60,7 @@ export default function PrimaryButton({
   ...props
 }: PrimaryButtonProps) {
   const buttonClassName = cn(
-    'h-10 cursor-pointer rounded-[10px] bg-transparent px-4 text-base font-semibold text-white hover:opacity-90 sm:h-11 sm:px-5 md:h-[50px] md:px-[18px]',
+    'relative inline-flex h-10 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-[10px] bg-transparent px-4 text-base font-semibold whitespace-nowrap text-white outline-none transition-all select-none hover:opacity-90 sm:h-11 sm:px-5 md:h-[50px] md:px-[18px]',
     className,
   );
   const buttonStyle = { backgroundImage: primaryButtonGradient, ...style };
@@ -71,10 +71,7 @@ export default function PrimaryButton({
         href={href}
         onClick={onClick}
         data-shine=""
-        className={cn(
-          buttonClassName,
-          'relative inline-flex shrink-0 items-center justify-center overflow-hidden whitespace-nowrap transition-all outline-none select-none',
-        )}
+        className={buttonClassName}
         style={buttonStyle}
       >
         <PrimaryButtonContent showArrow={showArrow}>

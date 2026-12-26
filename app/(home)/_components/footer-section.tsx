@@ -12,7 +12,7 @@ const quickLinks = [
   { label: 'Our Services', href: '/services' },
   { label: 'How It Works', href: '/how-it-works' },
   { label: 'Read Our Blog', href: '/blog' },
-  { label: 'Pricing', href: '/services/pricing' },
+  // { label: 'Pricing', href: '/services/pricing' },
 ];
 
 const smmPanelLinks = [

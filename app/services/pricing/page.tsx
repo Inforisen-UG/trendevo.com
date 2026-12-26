@@ -1,3 +1,8 @@
+import { notFound } from 'next/navigation';
+
+/*
+ * Pricing page — temporarily hidden. Uncomment below and remove notFound() to restore.
+ *
 import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/seo/metadata';
 import { data as servicesPricingPageData } from '@/app/services/pricing/page-data';
@@ -24,4 +29,9 @@ export default async function ServicesPricingPage() {
       <ServicesPricingCtaSection />
     </>
   );
+}
+*/
+
+export default function ServicesPricingPage() {
+  notFound();
 }
